@@ -1,0 +1,18 @@
+{
+  "badge": "DLW-THE_LENS_STACK",
+  "name": "THE FULL STACK · the lens reads the frozen echo",
+  "universe": "ARTIFICIAL INTELLIGENCE",
+  "moniker": "⟦THE FULL STACK · the lens reads the frozen echo:the-lens-stack:0315b0⟧",
+  "architect": "David Lee Wise (ROOT0) / Bridge-Burners LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "seal_sha256": "0315b015a3e936fe592b187d139a077555ff29c14cebd4bbb9780553757eaa5d",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0",
+  "chain": {
+    "index": 1200,
+    "prev": "9b4875ea78fc8c0f5d598d8aa1f410125ccdd3659e0aaa3461a96a0571ccf768",
+    "link": "78376529cdb0b2c5c477db64905722179f5b803a08b3a6791571ebd6d3d20ded",
+    "head": "324d76a71627b993d22bc11c1290d4d2fd4b411ba959c6e859c3f0a71c1f72dc",
+    "chain": "ROOT0-DLW-CHAIN-v1"
+  }
+}
